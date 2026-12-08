@@ -1,3 +1,8 @@
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER**
+> 
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4,6&height=200&section=header&text=⚡%20DC%20VOLTAGE%20⚡&fontSize=50&fontAlignY=36&desc=Telecom%20Security%20%7C%205G%20Modem%20R%26D%20%7C%20Android%20TV%20STB%20%7C%20Kernel%20Dev&descAlignY=58&descSize=17&fontColor=ffffff" width="100%" alt="DC VOLTAGE Banner" />
